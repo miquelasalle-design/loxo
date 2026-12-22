@@ -4,7 +4,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statS
 import { homedir } from "node:os";
 import path from "node:path";
 
-const OUT = "subir-a-github", BATCHES = { "1": ["app", "components", "lib", "docs", "infra", "scripts", "tests"], "2": ["data", "public", ".env.example", ".gitignore", "LICENSE", "README.md", "next.config.ts", "package.json", "package-lock.json", "tsconfig.json"] };
+const OUT = "subir-a-github", BATCHES = { "1": ["app", "components", "lib", "docs", "infra", "scripts", "tests"], "2": ["data", "public", ".env.example", ".gitignore", "LICENSE", "README.md", "next.config.ts", "package.json", "package-lock.json", "tsconfig.json", "vercel.json"] };
 const SKIP = [/^public\/maplibre-gl-worker\.mjs$/, /^infra\/datos(\/|$)/, /(^|\/)\.env(?!\.example$)/, /(^|\/)node_modules(\/|$)/];
 const user = path.basename(homedir());
 const BAD = [[/sk-ant-[\w-]{8,}/, "clave de Anthropic"], [/-----BEGIN [A-Z ]*PRIVATE KEY/, "clave privada"], [/[A-Z]:[\\/]+Users[\\/]/i, "ruta de este equipo"], [new RegExp("[\\\\/]" + user.replace(/[^\w]/g, "\\$&") + "[\\\\/]", "i"), "nombre de usuario"], [/[\w.+-]+@(gmail|hotmail|outlook|yahoo|icloud)\.\w+/i, "correo personal"], [/^[ \t]*[A-Z_]*(KEY|TOKEN|SECRET)=[^\s$#]+/m, "clave con valor"]];
