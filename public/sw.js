@@ -1,5 +1,5 @@
 // Sin conexión: páginas y datos ya visitados. Los viajes viven en IndexedDB.
-const V = "loxo-v4", MAX = 800;
+const V = "loxo-v5", MAX = 800;
 const CORE = ["/", "/viajes", "/guardados", "/mapa", "/explorar", "/nuevo", "/perfil", "/compartido"];
 
 /* Guarda cada pantalla principal junto con los scripts y estilos que enlaza. Un fallo suelto no impide instalar. */
@@ -16,7 +16,7 @@ const precache = async () => {
   for (let todo = [...assets]; todo.length;) {
     todo.forEach((a) => seen.add(a));
     await Promise.allSettled(todo.filter((a) => a.endsWith(".js")).map(async (a) => {
-      for (const m of (await (await fetch(a)).text()).matchAll(/static\/chunks\/[\w.~-]+\.(?:js|css)/g)) assets.add("/_next/" + m[0]);
+      for (const m of (await (await fetch(a)).text()).matchAll(/static\/(?:immutable\/)?chunks\/[\w.~-]+\.(?:js|css)/g)) assets.add("/_next/" + m[0]);
     }));
     todo = [...assets].filter((a) => !seen.has(a));
   }
