@@ -1,0 +1,179 @@
+{
+  "revisado": "2026-12-22",
+  "ciudades": [
+    {
+      "id": 2988507,
+      "ciudad": "París",
+      "pais": "FR",
+      "mapa": "https://download.geofabrik.de/europe/france/ile-de-france/ile-de-france-latest.osm.pbf",
+      "zona": [
+        1.95,
+        48.55,
+        2.85,
+        49.1
+      ],
+      "horarios": [
+        {
+          "tag": "idfm",
+          "operador": "Île-de-France Mobilités",
+          "url": "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip",
+          "licencia": "Licence Mobilités",
+          "comercial": "condiciones",
+          "terminos": "https://wiki.lafabriquedesmobilites.fr/wiki/Licence_Mobilités",
+          "nota": "Hay que identificarse ante el operador y respetar su política de movilidad. Leer el texto completo."
+        }
+      ]
+    },
+    {
+      "id": 2643743,
+      "ciudad": "Londres",
+      "pais": "GB",
+      "mapa": "https://download.geofabrik.de/europe/united-kingdom/england/greater-london/greater-london-latest.osm.pbf",
+      "zona": [
+        -0.55,
+        51.25,
+        0.35,
+        51.72
+      ],
+      "horarios": [
+        {
+          "tag": "bods",
+          "operador": "Bus Open Data Service",
+          "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/london/",
+          "licencia": "Open Government Licence 3.0",
+          "comercial": "si",
+          "terminos": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "nota": "Licencia según el registro de Transitous; la web oficial no se pudo abrir. Solo autobuses: el metro lo da la API de TfL."
+        }
+      ]
+    },
+    {
+      "id": 3128760,
+      "ciudad": "Barcelona",
+      "pais": "ES",
+      "mapa": "https://download.geofabrik.de/europe/spain/cataluna/cataluna-latest.osm.pbf",
+      "zona": [
+        1.85,
+        41.2,
+        2.35,
+        41.6
+      ],
+      "horarios": [
+        {
+          "tag": "fgc",
+          "operador": "Ferrocarrils de la Generalitat de Catalunya",
+          "url": "https://www.fgc.cat/google/google_transit.zip",
+          "licencia": "CC BY 4.0",
+          "comercial": "si",
+          "terminos": "https://dadesobertes.fgc.cat/explore/dataset/gtfs_zip/information/"
+        },
+        {
+          "tag": "renfe",
+          "operador": "Renfe Operadora (Cercanías)",
+          "url": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
+          "licencia": "CC BY 4.0",
+          "comercial": "si",
+          "terminos": "https://data.renfe.com/legal",
+          "nota": "Citar «Origen de los datos: Renfe Operadora»."
+        },
+        {
+          "tag": "tmb",
+          "operador": "Transports Metropolitans de Barcelona (metro y bus)",
+          "url": "https://api.tmb.cat/v1/static/datasets/gtfs.zip?app_id=${TMB_APP_ID}&app_key=${TMB_APP_KEY}",
+          "licencia": "Sin confirmar",
+          "comercial": "sin-confirmar",
+          "terminos": "https://developer.tmb.cat/",
+          "nota": "Exige registro y clave. Sin él, Barcelona no tiene metro."
+        },
+        {
+          "tag": "trambaix",
+          "operador": "TRAM (Trambaix)",
+          "url": "https://opendata.tram.cat/GTFS/zip/TBX.zip",
+          "licencia": "Condiciones propias",
+          "comercial": "sin-confirmar",
+          "terminos": "https://opendata.tram.cat/assets/pdf/condicions_en.pdf"
+        },
+        {
+          "tag": "trambesos",
+          "operador": "TRAM (Trambesòs)",
+          "url": "https://opendata.tram.cat/GTFS/zip/TBS.zip",
+          "licencia": "Condiciones propias",
+          "comercial": "sin-confirmar",
+          "terminos": "https://opendata.tram.cat/assets/pdf/condicions_en.pdf"
+        }
+      ]
+    },
+    {
+      "id": 2267057,
+      "ciudad": "Lisboa",
+      "pais": "PT",
+      "mapa": "https://download.geofabrik.de/europe/portugal/portugal-latest.osm.pbf",
+      "zona": [
+        -9.55,
+        38.55,
+        -8.9,
+        38.95
+      ],
+      "horarios": [
+        {
+          "tag": "metrolisboa",
+          "operador": "Metropolitano de Lisboa",
+          "url": "https://www.metrolisboa.pt/google_transit/googleTransit.zip",
+          "licencia": "CC BY",
+          "comercial": "si",
+          "terminos": "https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/"
+        },
+        {
+          "tag": "cmetropolitana",
+          "operador": "Carris Metropolitana",
+          "url": "https://api.carrismetropolitana.pt/gtfs",
+          "licencia": "CC BY 4.0",
+          "comercial": "si",
+          "terminos": "https://github.com/carrismetropolitana/gtfs"
+        },
+        {
+          "tag": "carris",
+          "operador": "Carris",
+          "url": "https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS",
+          "licencia": "Sin confirmar",
+          "comercial": "sin-confirmar",
+          "terminos": "https://dadosabertos.cm-lisboa.pt/dataset/informacao-sobre-transportes-publicos-da-cidade-de-lisboa-carris",
+          "nota": "El registro de Transitous indica CC0, pero no se ha visto en una página del operador. Sin él faltan los autobuses y tranvías del centro."
+        },
+        {
+          "tag": "cp",
+          "operador": "Comboios de Portugal",
+          "url": "https://publico.cp.pt/gtfs/gtfs.zip",
+          "licencia": "Sin confirmar",
+          "comercial": "sin-confirmar",
+          "terminos": "https://www.cp.pt/",
+          "nota": "Sin él no hay trenes a Sintra ni a Cascais."
+        }
+      ]
+    },
+    {
+      "id": 3169070,
+      "ciudad": "Roma",
+      "pais": "IT",
+      "mapa": "https://download.geofabrik.de/europe/italy/centro/centro-latest.osm.pbf",
+      "zona": [
+        12.15,
+        41.7,
+        12.75,
+        42.05
+      ],
+      "horarios": [
+        {
+          "tag": "roma",
+          "operador": "Roma Servizi per la Mobilità (ATAC y otros)",
+          "url": "https://romamobilita.it/sites/default/files/rome_static_gtfs.zip",
+          "licencia": "CC BY 3.0",
+          "comercial": "si",
+          "terminos": "https://romamobilita.it/it/tecnologie/open-data",
+          "nota": "Licencia según el registro de Transitland; la página del operador no la nombra.",
+          "directo": "https://romamobilita.it/sites/default/files/rome_rtgtfs_trip_updates_feed.pb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "checked": "2026-12-22",
+ "cities": [
+  { "id": 2988507, "city": "París", "currency": "EUR", "url": "https://www.iledefrance-mobilites.fr/es/tarifs-titres-de-transport-en-commun", "source": "Île-de-France Mobilités",
+    "single": { "name": "Ticket Métro-Train-RER", "prices": [["2026-01-01", 2.55], ["2027-01-01", 2.6]], "note": "No incluye aeropuertos.", "modes": ["metro", "tren"], "operators": "", "covers": "viaje" },
+    "passes": [{ "name": "Navigo Jour", "days": 1, "kind": "dia", "prices": [["2026-01-01", 12.3], ["2027-01-01", 12.6]], "note": "Un día natural, todas las zonas. No incluye aeropuertos." }] },
+  { "id": 2643743, "city": "Londres", "currency": "GBP", "url": "https://tfl.gov.uk/fares/find-fares/caps-and-travelcard-prices", "source": "Transport for London",
+    "passes": [{ "name": "Tope diario, zonas 1 y 2", "days": 1, "kind": "tope", "prices": [["2026-03-02", 8.9]], "note": "Se aplica solo al pagar siempre con la misma tarjeta. No hay que comprar nada.", "within": { "lat": 51.5074, "lon": -0.1278, "m": 5500 } }] },
+  { "id": 3128760, "city": "Barcelona", "currency": "EUR", "url": "https://www.tmb.cat/es/tarifas-metro-bus-barcelona", "source": "TMB",
+    "single": { "name": "Billete sencillo", "prices": [["2026-01-15", 2.9]], "note": "No llega al aeropuerto en metro.", "modes": ["metro", "bus"], "operators": "TMB|Transports Metropolitans", "covers": "vehiculo" },
+    "passes": [
+     { "name": "T-casual", "trips": 10, "kind": "viajes", "prices": [["2026-01-15", 13]], "note": "Diez viajes, una sola persona. Zona 1." },
+     { "name": "T-día", "days": 1, "kind": "horas", "prices": [["2026-01-15", 12]], "note": "24 horas desde el primer uso. Zona 1." }] },
+  { "id": 2267057, "city": "Lisboa", "currency": "EUR", "url": "https://www.metrolisboa.pt/wp-content/uploads/2025/12/Tarifas_site_2026_PT.pdf", "source": "Metropolitano de Lisboa",
+    "single": { "name": "Bilhete Carris/Metro", "prices": [["2026-01-01", 1.9]], "note": "Se carga en una tarjeta que se paga aparte.", "modes": ["metro", "bus", "tranvia"], "operators": "Carris(?! Metropolitana)|^Metropolitano", "covers": "viaje" },
+    "passes": [{ "name": "24 h Carris/Metro", "days": 1, "kind": "horas", "prices": [["2026-01-01", 7.25]], "note": "24 horas desde el primer uso." }] },
+  { "id": 3169070, "city": "Roma", "currency": "EUR", "url": "https://www.atac.roma.it/en/tickets-and-passes/bit", "source": "ATAC",
+    "single": { "name": "BIT, 100 minutos", "prices": [["2025-07-01", 1.5]], "note": "En metro, un solo trayecto.", "modes": ["metro", "bus", "tranvia"], "operators": "atac", "covers": "viaje" },
+    "passes": [
+     { "name": "Roma 24H", "days": 1, "kind": "horas", "prices": [["2025-07-01", 8.5]], "note": "24 horas desde el primer uso." },
+     { "name": "Roma 48H", "days": 2, "kind": "horas", "prices": [["2025-07-01", 15]], "note": "48 horas desde el primer uso." },
+     { "name": "Roma 72H", "days": 3, "kind": "horas", "prices": [["2025-07-01", 22]], "note": "72 horas desde el primer uso." },
+     { "name": "CIS semanal", "days": 7, "kind": "dia", "prices": [["2025-07-01", 29]], "note": "Siete días naturales." }] }
+ ]
+}

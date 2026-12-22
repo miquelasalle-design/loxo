@@ -1,0 +1,81 @@
+# Servidores propios de Loxo. Guía: infra/README.md
+# Todo queda tras una única entrada en 127.0.0.1:8088: nada se expone a internet.
+name: loxo
+x-comun: &comun
+  restart: unless-stopped
+  user: "${LOXO_UID:-1000}:${LOXO_GID:-1000}"
+  logging: { options: { max-size: 10m, max-file: "3" } }
+
+services:
+  entrada:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["127.0.0.1:8088:8088"]
+    volumes: ["./entrada/Caddyfile:/etc/caddy/Caddyfile:ro"]
+
+  motis:
+    <<: *comun
+    image: &motis ghcr.io/motis-project/motis:2.11.4
+    working_dir: /srv
+    command: ["/motis", "server"]
+    volumes: ["./datos/motis:/srv"]
+
+  photon:
+    <<: *comun
+    build: &photon ./photon
+    command: ["serve", "-data-dir", "/srv", "-listen-ip", "0.0.0.0"]
+    environment: { JAVA_TOOL_OPTIONS: "-Xmx${PHOTON_MEMORIA:-4g}" }
+    volumes: ["./datos/photon:/srv"]
+
+  osrm-foot: &osrm
+    <<: *comun
+    image: &osrm-imagen ghcr.io/project-osrm/osrm-backend:26.11-debian
+    command: ["osrm-routed", "--algorithm", "mld", "/srv/foot/ciudades.osrm"]
+    volumes: ["./datos/osrm:/srv:ro"]
+  osrm-bike:
+    <<: *osrm
+    command: ["osrm-routed", "--algorithm", "mld", "/srv/bike/ciudades.osrm"]
+  osrm-car:
+    <<: *osrm
+    command: ["osrm-routed", "--algorithm", "mld", "/srv/car/ciudades.osrm"]
+
+  # --- Tareas de preparación: las lanza actualizar.sh ---
+  preparar:
+    profiles: [tareas]
+    build: ./preparar
+    user: "${LOXO_UID:-1000}:${LOXO_GID:-1000}"
+    environment: [TMB_APP_ID, TMB_APP_KEY, INCLUIR_SIN_CONFIRMAR]
+    volumes: ["./datos:/datos", "../data/transporte.json:/transporte.json:ro"]
+  motis-importar:
+    profiles: [tareas]
+    image: *motis
+    user: "${LOXO_UID:-1000}:${LOXO_GID:-1000}"
+    working_dir: /srv
+    command: ["/motis", "import"]
+    volumes: ["./datos/motis-nuevo:/srv"]
+  osrm-importar:
+    profiles: [tareas]
+    image: *osrm-imagen
+    user: "${LOXO_UID:-1000}:${LOXO_GID:-1000}"
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        for par in foot:foot bike:bicycle car:car; do
+          modo=$${par%%:*}; perfil=$${par##*:}
+          mkdir -p /srv/$$modo
+          ln -sf ../ciudades.osm.pbf /srv/$$modo/ciudades.osm.pbf
+          osrm-extract -p /opt/$$perfil.lua /srv/$$modo/ciudades.osm.pbf
+          osrm-partition /srv/$$modo/ciudades.osrm
+          osrm-customize /srv/$$modo/ciudades.osrm
+        done
+    volumes: ["./datos/osrm-nuevo:/srv"]
+  photon-importar:
+    profiles: [tareas]
+    build: *photon
+    user: "${LOXO_UID:-1000}:${LOXO_GID:-1000}"
+    entrypoint: ["/bin/bash", "-euo", "pipefail", "-c"]
+    environment: { JAVA_TOOL_OPTIONS: "-Xmx${PHOTON_MEMORIA_IMPORTAR:-8g}", PAISES: "${PHOTON_PAISES:-}" }
+    command:
+      - |
+        zstd --stdout -d /descargas/photon-europa.jsonl.zst | java -jar /photon.jar import -import-file - -data-dir /srv -country-codes "$$PAISES" -languages es,en
+    volumes: ["./datos/photon-nuevo:/srv", "./datos/descargas:/descargas:ro"]

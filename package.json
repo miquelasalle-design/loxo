@@ -1,0 +1,39 @@
+{
+  "name": "loxo",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "catalog": "node scripts/build-catalog.mjs",
+    "worker": "node scripts/copy-worker.mjs",
+    "predev": "npm run worker",
+    "dev": "next dev",
+    "prebuild": "npm run worker",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types \"tests/*.test.ts\"",
+    "servidores": "node scripts/servidores.ts",
+    "subida": "node scripts/preparar-subida.mjs",
+    "licencias": "node scripts/licencias.ts",
+    "sights": "node scripts/build-sights.mjs",
+    "models": "node scripts/build-models.mjs && node scripts/taper-eiffel.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.95.0",
+    "maplibre-gl": "^6.23.1",
+    "next": "^16.5.3",
+    "opening_hours": "^3.16.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}

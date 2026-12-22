@@ -1,0 +1,194 @@
+[
+ {
+  "id": "Q10285",
+  "name": "Coliseo",
+  "center": [
+   12.49223,
+   41.89021
+  ],
+  "radius": 110,
+  "height": 49,
+  "parts": 11,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q12512",
+  "name": "Basílica de San Pedro",
+  "center": [
+   12.45333,
+   41.90222
+  ],
+  "radius": 115,
+  "height": 137,
+  "parts": 18,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q160659",
+  "name": "London Eye",
+  "center": [
+   -0.11955,
+   51.50333
+  ],
+  "radius": 75,
+  "height": 136,
+  "parts": 446,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q173882",
+  "name": "Catedral de San Pablo",
+  "center": [
+   -0.09835,
+   51.51384
+  ],
+  "radius": 95,
+  "height": 111,
+  "parts": 113,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q18536",
+  "name": "The Shard",
+  "center": [
+   -0.0865,
+   51.5045
+  ],
+  "radius": 45,
+  "height": 310,
+  "parts": 11,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q207870",
+  "name": "Casa Milà",
+  "center": [
+   2.16191,
+   41.39526
+  ],
+  "radius": 32,
+  "height": 29,
+  "parts": 20,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q215003",
+  "name": "Torre de Belém",
+  "center": [
+   -9.21597,
+   38.69158
+  ],
+  "radius": 30,
+  "height": 30,
+  "parts": 15,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q243",
+  "name": "Torre Eiffel",
+  "center": [
+   2.29448,
+   48.85837
+  ],
+  "radius": 85,
+  "height": 330,
+  "parts": 26,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q2981",
+  "name": "Notre-Dame",
+  "center": [
+   2.34987,
+   48.85296
+  ],
+  "radius": 75,
+  "height": 96,
+  "parts": 83,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q41225",
+  "name": "Big Ben",
+  "center": [
+   -0.12463,
+   51.50073
+  ],
+  "radius": 13,
+  "height": 96,
+  "parts": 83,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q461371",
+  "name": "Casa Batlló",
+  "center": [
+   2.16477,
+   41.39164
+  ],
+  "radius": 20,
+  "height": 29,
+  "parts": 15,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q48435",
+  "name": "Sagrada Família",
+  "center": [
+   2.17436,
+   41.40363
+  ],
+  "radius": 85,
+  "height": 185,
+  "parts": 43,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q64436",
+  "name": "Arco de Triunfo",
+  "center": [
+   2.29503,
+   48.87379
+  ],
+  "radius": 35,
+  "height": 50,
+  "parts": 15,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q83125",
+  "name": "Tower Bridge",
+  "center": [
+   -0.07536,
+   51.50555
+  ],
+  "radius": 140,
+  "height": 65,
+  "parts": 29,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q9188",
+  "name": "Empire State Building",
+  "center": [
+   -73.98566,
+   40.74844
+  ],
+  "radius": 60,
+  "height": 443,
+  "parts": 11,
+  "fetchedAt": "2026-12-22"
+ },
+ {
+  "id": "Q9202",
+  "name": "Estatua de la Libertad",
+  "center": [
+   -74.0445,
+   40.68925
+  ],
+  "radius": 45,
+  "height": 47,
+  "parts": 22,
+  "fetchedAt": "2026-12-22"
+ }
+]

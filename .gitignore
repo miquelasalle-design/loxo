@@ -1,0 +1,9 @@
+node_modules
+.next
+.cache
+.env*.local
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+subir-a-github
+public/maplibre-gl-worker.mjs

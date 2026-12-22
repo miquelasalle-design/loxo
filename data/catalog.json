@@ -1,0 +1,3747 @@
+{
+ "generatedAt": "2026-12-22T12:51:17.501Z",
+ "climateSource": "Media 2023–2025 de reanálisis ERA5 (Open-Meteo)",
+ "destinations": [
+  {
+   "id": 2267057,
+   "name": "Lisboa",
+   "country": "Portugal",
+   "cc": "PT",
+   "lat": 38.72509,
+   "lon": -9.1498,
+   "tz": "Europe/Lisbon",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "cultura"
+   ],
+   "blurb": "Colinas, azulejos y miradores sobre el Tajo.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lisbon_alfalma.jpg/1920px-Lisbon_alfalma.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lisbon_alfalma.jpg",
+    "subject": "Alfama",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "w": 5464,
+    "h": 3070,
+    "article": "Alfama",
+    "file": "Lisbon alfalma.jpg"
+   },
+   "climate": [
+    {
+     "hi": 16,
+     "lo": 10,
+     "wet": 10
+    },
+    {
+     "hi": 16,
+     "lo": 10,
+     "wet": 7
+    },
+    {
+     "hi": 17,
+     "lo": 10,
+     "wet": 14
+    },
+    {
+     "hi": 21,
+     "lo": 13,
+     "wet": 9
+    },
+    {
+     "hi": 23,
+     "lo": 14,
+     "wet": 3
+    },
+    {
+     "hi": 27,
+     "lo": 17,
+     "wet": 4
+    },
+    {
+     "hi": 29,
+     "lo": 18,
+     "wet": 1
+    },
+    {
+     "hi": 30,
+     "lo": 19,
+     "wet": 0
+    },
+    {
+     "hi": 26,
+     "lo": 17,
+     "wet": 6
+    },
+    {
+     "hi": 24,
+     "lo": 16,
+     "wet": 11
+    },
+    {
+     "hi": 19,
+     "lo": 13,
+     "wet": 10
+    },
+    {
+     "hi": 15,
+     "lo": 9,
+     "wet": 9
+    }
+   ]
+  },
+  {
+   "id": 2735943,
+   "name": "Oporto",
+   "country": "Portugal",
+   "cc": "PT",
+   "lat": 41.1485,
+   "lon": -8.61097,
+   "tz": "Europe/Lisbon",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "arquitectura"
+   ],
+   "blurb": "Ribera, bodegas y puentes de hierro sobre el Duero.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG/1920px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_02.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_02.JPG",
+    "subject": "Puente Don Luis I",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "w": 5513,
+    "h": 3030,
+    "article": "Dom Luís I Bridge",
+    "file": "Puente Don Luis I, Oporto, Portugal, 2012-05-09, DD 02.JPG"
+   },
+   "climate": [
+    {
+     "hi": 14,
+     "lo": 8,
+     "wet": 14
+    },
+    {
+     "hi": 15,
+     "lo": 8,
+     "wet": 9
+    },
+    {
+     "hi": 16,
+     "lo": 9,
+     "wet": 17
+    },
+    {
+     "hi": 19,
+     "lo": 11,
+     "wet": 10
+    },
+    {
+     "hi": 20,
+     "lo": 12,
+     "wet": 11
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 8
+    },
+    {
+     "hi": 24,
+     "lo": 16,
+     "wet": 4
+    },
+    {
+     "hi": 25,
+     "lo": 17,
+     "wet": 2
+    },
+    {
+     "hi": 22,
+     "lo": 15,
+     "wet": 8
+    },
+    {
+     "hi": 21,
+     "lo": 15,
+     "wet": 16
+    },
+    {
+     "hi": 17,
+     "lo": 12,
+     "wet": 15
+    },
+    {
+     "hi": 14,
+     "lo": 8,
+     "wet": 13
+    }
+   ]
+  },
+  {
+   "id": 2510911,
+   "name": "Sevilla",
+   "country": "España",
+   "cc": "ES",
+   "lat": 37.38283,
+   "lon": -5.97317,
+   "tz": "Europe/Madrid",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia"
+   ],
+   "blurb": "Patios, palacios y vida en la calle.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/1920px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg",
+    "subject": "Plaza de España",
+    "author": "Carlos Delgado",
+    "license": "CC BY-SA 4.0",
+    "w": 3888,
+    "h": 2592,
+    "article": "Plaza de España, Seville",
+    "file": "Plaza de España (Sevilla) - 01.jpg"
+   },
+   "climate": [
+    {
+     "hi": 16,
+     "lo": 7,
+     "wet": 8
+    },
+    {
+     "hi": 19,
+     "lo": 8,
+     "wet": 6
+    },
+    {
+     "hi": 21,
+     "lo": 10,
+     "wet": 13
+    },
+    {
+     "hi": 26,
+     "lo": 13,
+     "wet": 4
+    },
+    {
+     "hi": 29,
+     "lo": 16,
+     "wet": 5
+    },
+    {
+     "hi": 34,
+     "lo": 20,
+     "wet": 3
+    },
+    {
+     "hi": 37,
+     "lo": 22,
+     "wet": 0
+    },
+    {
+     "hi": 38,
+     "lo": 23,
+     "wet": 0
+    },
+    {
+     "hi": 31,
+     "lo": 19,
+     "wet": 2
+    },
+    {
+     "hi": 27,
+     "lo": 17,
+     "wet": 9
+    },
+    {
+     "hi": 20,
+     "lo": 11,
+     "wet": 6
+    },
+    {
+     "hi": 16,
+     "lo": 7,
+     "wet": 5
+    }
+   ]
+  },
+  {
+   "id": 2517117,
+   "name": "Granada",
+   "country": "España",
+   "cc": "ES",
+   "lat": 37.18817,
+   "lon": -3.60667,
+   "tz": "Europe/Madrid",
+   "tags": [
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "La Alhambra frente a Sierra Nevada.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1920px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+    "subject": "Alhambra",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "w": 6709,
+    "h": 3770,
+    "article": "Alhambra",
+    "file": "Granada - View from Mirador de San Nicolás - 02.jpg"
+   },
+   "climate": [
+    {
+     "hi": 14,
+     "lo": 4,
+     "wet": 8
+    },
+    {
+     "hi": 15,
+     "lo": 5,
+     "wet": 7
+    },
+    {
+     "hi": 17,
+     "lo": 7,
+     "wet": 13
+    },
+    {
+     "hi": 22,
+     "lo": 9,
+     "wet": 6
+    },
+    {
+     "hi": 25,
+     "lo": 12,
+     "wet": 6
+    },
+    {
+     "hi": 31,
+     "lo": 18,
+     "wet": 3
+    },
+    {
+     "hi": 36,
+     "lo": 22,
+     "wet": 0
+    },
+    {
+     "hi": 36,
+     "lo": 22,
+     "wet": 0
+    },
+    {
+     "hi": 29,
+     "lo": 16,
+     "wet": 4
+    },
+    {
+     "hi": 24,
+     "lo": 13,
+     "wet": 10
+    },
+    {
+     "hi": 18,
+     "lo": 8,
+     "wet": 5
+    },
+    {
+     "hi": 14,
+     "lo": 4,
+     "wet": 6
+    }
+   ]
+  },
+  {
+   "id": 3110044,
+   "name": "San Sebastián",
+   "country": "España",
+   "cc": "ES",
+   "lat": 43.31283,
+   "lon": -1.97499,
+   "tz": "Europe/Madrid",
+   "tags": [
+    "playa",
+    "gastronomia",
+    "tranquilo"
+   ],
+   "blurb": "Una bahía urbana y una cocina que justifica el viaje.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg/1920px-San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Sebasti%C3%A1n_-_Ayuntamiento_10.jpg",
+    "subject": "Ayuntamiento",
+    "article": "San Sebastián",
+    "file": "San_Sebastián_-_Ayuntamiento_10.jpg",
+    "author": "Zarateman",
+    "license": "CC0",
+    "w": 1931,
+    "h": 1356
+   },
+   "climate": [
+    {
+     "hi": 13,
+     "lo": 6,
+     "wet": 16
+    },
+    {
+     "hi": 15,
+     "lo": 7,
+     "wet": 12
+    },
+    {
+     "hi": 16,
+     "lo": 8,
+     "wet": 17
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 16
+    },
+    {
+     "hi": 19,
+     "lo": 12,
+     "wet": 19
+    },
+    {
+     "hi": 23,
+     "lo": 16,
+     "wet": 15
+    },
+    {
+     "hi": 24,
+     "lo": 17,
+     "wet": 14
+    },
+    {
+     "hi": 25,
+     "lo": 17,
+     "wet": 15
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 14
+    },
+    {
+     "hi": 22,
+     "lo": 14,
+     "wet": 14
+    },
+    {
+     "hi": 17,
+     "lo": 10,
+     "wet": 16
+    },
+    {
+     "hi": 14,
+     "lo": 8,
+     "wet": 16
+    }
+   ]
+  },
+  {
+   "id": 2988507,
+   "name": "París",
+   "country": "Francia",
+   "cc": "FR",
+   "lat": 48.85341,
+   "lon": 2.3488,
+   "tz": "Europe/Paris",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia"
+   ],
+   "blurb": "Museos, puentes y barrios que piden caminar.",
+   "days": "4–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg/1920px-Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg",
+    "subject": "Puente Alejandro III",
+    "author": "Jebulon",
+    "license": "CC0",
+    "w": 4566,
+    "h": 2239,
+    "article": "Pont Alexandre III",
+    "file": "Pont Alexandre III depuis pont de la Concorde Paris.jpg"
+   },
+   "climate": [
+    {
+     "hi": 7,
+     "lo": 2,
+     "wet": 14
+    },
+    {
+     "hi": 10,
+     "lo": 3,
+     "wet": 9
+    },
+    {
+     "hi": 13,
+     "lo": 5,
+     "wet": 16
+    },
+    {
+     "hi": 16,
+     "lo": 7,
+     "wet": 13
+    },
+    {
+     "hi": 20,
+     "lo": 10,
+     "wet": 15
+    },
+    {
+     "hi": 25,
+     "lo": 14,
+     "wet": 11
+    },
+    {
+     "hi": 25,
+     "lo": 15,
+     "wet": 14
+    },
+    {
+     "hi": 25,
+     "lo": 15,
+     "wet": 11
+    },
+    {
+     "hi": 22,
+     "lo": 13,
+     "wet": 12
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 13
+    },
+    {
+     "hi": 12,
+     "lo": 6,
+     "wet": 13
+    },
+    {
+     "hi": 9,
+     "lo": 4,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 2643743,
+   "name": "Londres",
+   "country": "Reino Unido",
+   "cc": "GB",
+   "lat": 51.50853,
+   "lon": -0.12574,
+   "tz": "Europe/London",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia"
+   ],
+   "blurb": "Museos gratuitos, parques reales y el Támesis.",
+   "days": "4–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg/1920px-Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+    "subject": "Palacio de Westminster",
+    "article": "Palace of Westminster",
+    "file": "Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+    "author": "ThatsTheBoss",
+    "license": "CC0",
+    "w": 4032,
+    "h": 3024
+   },
+   "climate": [
+    {
+     "hi": 8,
+     "lo": 2,
+     "wet": 11
+    },
+    {
+     "hi": 10,
+     "lo": 4,
+     "wet": 11
+    },
+    {
+     "hi": 12,
+     "lo": 5,
+     "wet": 14
+    },
+    {
+     "hi": 15,
+     "lo": 6,
+     "wet": 11
+    },
+    {
+     "hi": 19,
+     "lo": 9,
+     "wet": 10
+    },
+    {
+     "hi": 23,
+     "lo": 12,
+     "wet": 7
+    },
+    {
+     "hi": 22,
+     "lo": 14,
+     "wet": 11
+    },
+    {
+     "hi": 23,
+     "lo": 14,
+     "wet": 7
+    },
+    {
+     "hi": 20,
+     "lo": 12,
+     "wet": 13
+    },
+    {
+     "hi": 16,
+     "lo": 9,
+     "wet": 13
+    },
+    {
+     "hi": 11,
+     "lo": 6,
+     "wet": 13
+    },
+    {
+     "hi": 10,
+     "lo": 5,
+     "wet": 11
+    }
+   ]
+  },
+  {
+   "id": 3128760,
+   "name": "Barcelona",
+   "country": "España",
+   "cc": "ES",
+   "lat": 41.38879,
+   "lon": 2.15899,
+   "tz": "Europe/Madrid",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia",
+    "playa"
+   ],
+   "blurb": "Gaudí, barrios con vida y mar al final de la calle.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/1920px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+    "subject": "Sagrada Família",
+    "article": "Sagrada Família",
+    "file": "Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg",
+    "author": "ProtoplasmaKid",
+    "license": "CC BY 4.0",
+    "w": 3712,
+    "h": 5568
+   },
+   "climate": [
+    {
+     "hi": 15,
+     "lo": 5,
+     "wet": 3
+    },
+    {
+     "hi": 15,
+     "lo": 6,
+     "wet": 7
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 9
+    },
+    {
+     "hi": 19,
+     "lo": 10,
+     "wet": 7
+    },
+    {
+     "hi": 21,
+     "lo": 13,
+     "wet": 11
+    },
+    {
+     "hi": 27,
+     "lo": 19,
+     "wet": 7
+    },
+    {
+     "hi": 29,
+     "lo": 21,
+     "wet": 8
+    },
+    {
+     "hi": 30,
+     "lo": 22,
+     "wet": 6
+    },
+    {
+     "hi": 25,
+     "lo": 17,
+     "wet": 10
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 10
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 6
+    },
+    {
+     "hi": 15,
+     "lo": 6,
+     "wet": 7
+    }
+   ]
+  },
+  {
+   "id": 3117735,
+   "name": "Madrid",
+   "country": "España",
+   "cc": "ES",
+   "lat": 40.4165,
+   "lon": -3.70256,
+   "tz": "Europe/Madrid",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "gastronomia"
+   ],
+   "blurb": "Grandes museos y noches que empiezan tarde.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Edificio_Metr%C3%B3polis%2C_calle_de_Alcal%C3%A1%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_08.jpg/1920px-Edificio_Metr%C3%B3polis%2C_calle_de_Alcal%C3%A1%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edificio_Metr%C3%B3polis,_calle_de_Alcal%C3%A1,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_08.jpg",
+    "subject": "Edificio Metrópolis",
+    "article": "Metropolis Building",
+    "file": "Edificio_Metrópolis,_calle_de_Alcalá,_Madrid,_España,_2017-05-18,_DD_08.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "w": 7552,
+    "h": 5145
+   },
+   "climate": [
+    {
+     "hi": 11,
+     "lo": 2,
+     "wet": 8
+    },
+    {
+     "hi": 14,
+     "lo": 2,
+     "wet": 6
+    },
+    {
+     "hi": 16,
+     "lo": 5,
+     "wet": 13
+    },
+    {
+     "hi": 21,
+     "lo": 8,
+     "wet": 6
+    },
+    {
+     "hi": 24,
+     "lo": 11,
+     "wet": 8
+    },
+    {
+     "hi": 30,
+     "lo": 17,
+     "wet": 7
+    },
+    {
+     "hi": 35,
+     "lo": 20,
+     "wet": 0
+    },
+    {
+     "hi": 35,
+     "lo": 21,
+     "wet": 1
+    },
+    {
+     "hi": 26,
+     "lo": 15,
+     "wet": 5
+    },
+    {
+     "hi": 22,
+     "lo": 12,
+     "wet": 11
+    },
+    {
+     "hi": 15,
+     "lo": 6,
+     "wet": 6
+    },
+    {
+     "hi": 11,
+     "lo": 3,
+     "wet": 5
+    }
+   ]
+  },
+  {
+   "id": 3037543,
+   "name": "Annecy",
+   "country": "Francia",
+   "cc": "FR",
+   "lat": 45.90878,
+   "lon": 6.12565,
+   "tz": "Europe/Paris",
+   "tags": [
+    "naturaleza",
+    "tranquilo"
+   ],
+   "blurb": "Un lago alpino a la puerta de un casco antiguo con canales.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Aerial_image_of_Lake_Annecy_%28view_from_the_south%29.jpg/1920px-Aerial_image_of_Lake_Annecy_%28view_from_the_south%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lake_Annecy_(view_from_the_south).jpg",
+    "subject": "Lago de Annecy",
+    "author": "Carsten Steger",
+    "license": "CC BY-SA 4.0",
+    "w": 5500,
+    "h": 3395,
+    "article": "Lake Annecy",
+    "file": "Aerial image of Lake Annecy (view from the south).jpg"
+   },
+   "climate": [
+    {
+     "hi": 7,
+     "lo": 1,
+     "wet": 15
+    },
+    {
+     "hi": 10,
+     "lo": 2,
+     "wet": 9
+    },
+    {
+     "hi": 13,
+     "lo": 3,
+     "wet": 15
+    },
+    {
+     "hi": 15,
+     "lo": 5,
+     "wet": 13
+    },
+    {
+     "hi": 19,
+     "lo": 10,
+     "wet": 17
+    },
+    {
+     "hi": 25,
+     "lo": 15,
+     "wet": 13
+    },
+    {
+     "hi": 26,
+     "lo": 16,
+     "wet": 11
+    },
+    {
+     "hi": 28,
+     "lo": 17,
+     "wet": 9
+    },
+    {
+     "hi": 21,
+     "lo": 13,
+     "wet": 13
+    },
+    {
+     "hi": 17,
+     "lo": 9,
+     "wet": 13
+    },
+    {
+     "hi": 10,
+     "lo": 4,
+     "wet": 14
+    },
+    {
+     "hi": 8,
+     "lo": 1,
+     "wet": 11
+    }
+   ]
+  },
+  {
+   "id": 3169070,
+   "name": "Roma",
+   "country": "Italia",
+   "cc": "IT",
+   "lat": 41.89193,
+   "lon": 12.51133,
+   "tz": "Europe/Rome",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia"
+   ],
+   "blurb": "Dos mil años de ciudad superpuestos.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/1920px-Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+    "subject": "Foro Romano",
+    "author": "Wolfgang Moroder",
+    "license": "CC BY-SA 3.0",
+    "w": 17000,
+    "h": 6980,
+    "article": "Roman Forum",
+    "file": "Foro Romano Musei Capitolini Roma.jpg"
+   },
+   "climate": [
+    {
+     "hi": 14,
+     "lo": 5,
+     "wet": 9
+    },
+    {
+     "hi": 15,
+     "lo": 5,
+     "wet": 8
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 13
+    },
+    {
+     "hi": 20,
+     "lo": 9,
+     "wet": 11
+    },
+    {
+     "hi": 23,
+     "lo": 13,
+     "wet": 14
+    },
+    {
+     "hi": 30,
+     "lo": 19,
+     "wet": 8
+    },
+    {
+     "hi": 34,
+     "lo": 22,
+     "wet": 3
+    },
+    {
+     "hi": 33,
+     "lo": 21,
+     "wet": 7
+    },
+    {
+     "hi": 28,
+     "lo": 17,
+     "wet": 8
+    },
+    {
+     "hi": 24,
+     "lo": 14,
+     "wet": 12
+    },
+    {
+     "hi": 17,
+     "lo": 9,
+     "wet": 10
+    },
+    {
+     "hi": 14,
+     "lo": 5,
+     "wet": 7
+    }
+   ]
+  },
+  {
+   "id": 3164603,
+   "name": "Venecia",
+   "country": "Italia",
+   "cc": "IT",
+   "lat": 45.43713,
+   "lon": 12.33265,
+   "tz": "Europe/Rome",
+   "tags": [
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Una ciudad que se recorre a pie y por agua.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg/1920px-View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Grand_Canal_from_Rialto_to_Ca%27Foscari.jpg",
+    "subject": "Gran Canal",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "w": 7360,
+    "h": 4026,
+    "article": "Grand Canal (Venice)",
+    "file": "View of the Grand Canal from Rialto to Ca'Foscari.jpg"
+   },
+   "climate": [
+    {
+     "hi": 8,
+     "lo": 2,
+     "wet": 10
+    },
+    {
+     "hi": 10,
+     "lo": 3,
+     "wet": 6
+    },
+    {
+     "hi": 14,
+     "lo": 6,
+     "wet": 13
+    },
+    {
+     "hi": 17,
+     "lo": 9,
+     "wet": 10
+    },
+    {
+     "hi": 21,
+     "lo": 13,
+     "wet": 16
+    },
+    {
+     "hi": 27,
+     "lo": 18,
+     "wet": 8
+    },
+    {
+     "hi": 29,
+     "lo": 20,
+     "wet": 11
+    },
+    {
+     "hi": 29,
+     "lo": 20,
+     "wet": 8
+    },
+    {
+     "hi": 25,
+     "lo": 16,
+     "wet": 10
+    },
+    {
+     "hi": 19,
+     "lo": 12,
+     "wet": 11
+    },
+    {
+     "hi": 13,
+     "lo": 5,
+     "wet": 7
+    },
+    {
+     "hi": 9,
+     "lo": 2,
+     "wet": 6
+    }
+   ]
+  },
+  {
+   "id": 3170051,
+   "name": "Positano",
+   "country": "Italia",
+   "cc": "IT",
+   "lat": 40.62829,
+   "lon": 14.48427,
+   "tz": "Europe/Rome",
+   "tags": [
+    "playa",
+    "tranquilo"
+   ],
+   "blurb": "Casas en vertical sobre la costa amalfitana.",
+   "days": "2–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Positano_Sunset.JPG/1920px-Positano_Sunset.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Positano_Sunset.JPG",
+    "subject": "Casas sobre el mar",
+    "author": "JeCCo",
+    "license": "CC BY 4.0",
+    "w": 4272,
+    "h": 2848,
+    "article": "Positano",
+    "file": "Positano Sunset.JPG"
+   },
+   "climate": [
+    {
+     "hi": 13,
+     "lo": 8,
+     "wet": 16
+    },
+    {
+     "hi": 14,
+     "lo": 7,
+     "wet": 9
+    },
+    {
+     "hi": 15,
+     "lo": 9,
+     "wet": 14
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 13
+    },
+    {
+     "hi": 21,
+     "lo": 14,
+     "wet": 16
+    },
+    {
+     "hi": 27,
+     "lo": 19,
+     "wet": 7
+    },
+    {
+     "hi": 30,
+     "lo": 22,
+     "wet": 4
+    },
+    {
+     "hi": 30,
+     "lo": 22,
+     "wet": 8
+    },
+    {
+     "hi": 26,
+     "lo": 19,
+     "wet": 8
+    },
+    {
+     "hi": 22,
+     "lo": 16,
+     "wet": 13
+    },
+    {
+     "hi": 17,
+     "lo": 11,
+     "wet": 16
+    },
+    {
+     "hi": 14,
+     "lo": 8,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 264371,
+   "name": "Atenas",
+   "country": "Grecia",
+   "cc": "GR",
+   "lat": 37.98376,
+   "lon": 23.72784,
+   "tz": "Europe/Athens",
+   "tags": [
+    "cultura",
+    "ciudad",
+    "gastronomia"
+   ],
+   "blurb": "La Acrópolis y, debajo, una capital muy viva.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_Parthenon_in_Athens.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "subject": "Partenón",
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "w": 1144,
+    "h": 804,
+    "article": "Parthenon",
+    "file": "The Parthenon in Athens.jpg"
+   },
+   "climate": [
+    {
+     "hi": 14,
+     "lo": 7,
+     "wet": 6
+    },
+    {
+     "hi": 13,
+     "lo": 6,
+     "wet": 7
+    },
+    {
+     "hi": 18,
+     "lo": 9,
+     "wet": 8
+    },
+    {
+     "hi": 21,
+     "lo": 12,
+     "wet": 9
+    },
+    {
+     "hi": 25,
+     "lo": 16,
+     "wet": 8
+    },
+    {
+     "hi": 32,
+     "lo": 22,
+     "wet": 4
+    },
+    {
+     "hi": 36,
+     "lo": 25,
+     "wet": 1
+    },
+    {
+     "hi": 34,
+     "lo": 24,
+     "wet": 3
+    },
+    {
+     "hi": 29,
+     "lo": 20,
+     "wet": 5
+    },
+    {
+     "hi": 24,
+     "lo": 16,
+     "wet": 3
+    },
+    {
+     "hi": 20,
+     "lo": 12,
+     "wet": 9
+    },
+    {
+     "hi": 16,
+     "lo": 9,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 252919,
+   "name": "Santorini",
+   "country": "Grecia",
+   "cc": "GR",
+   "lat": 36.40572,
+   "lon": 25.45682,
+   "tz": "Europe/Athens",
+   "tags": [
+    "playa",
+    "arquitectura"
+   ],
+   "blurb": "Pueblos blancos en el borde de una caldera.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Oia_sunset_-_panoramio_%282%29.jpg/1920px-Oia_sunset_-_panoramio_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oia_sunset_-_panoramio_(2).jpg",
+    "subject": "Oía",
+    "author": "TomasEE",
+    "license": "CC BY 3.0",
+    "w": 5202,
+    "h": 3465,
+    "article": "Oia, Greece",
+    "file": "Oia sunset - panoramio (2).jpg"
+   },
+   "climate": [
+    {
+     "hi": 16,
+     "lo": 12,
+     "wet": 9
+    },
+    {
+     "hi": 14,
+     "lo": 11,
+     "wet": 7
+    },
+    {
+     "hi": 17,
+     "lo": 13,
+     "wet": 5
+    },
+    {
+     "hi": 19,
+     "lo": 14,
+     "wet": 6
+    },
+    {
+     "hi": 22,
+     "lo": 17,
+     "wet": 6
+    },
+    {
+     "hi": 28,
+     "lo": 22,
+     "wet": 1
+    },
+    {
+     "hi": 30,
+     "lo": 24,
+     "wet": 0
+    },
+    {
+     "hi": 29,
+     "lo": 24,
+     "wet": 1
+    },
+    {
+     "hi": 27,
+     "lo": 23,
+     "wet": 1
+    },
+    {
+     "hi": 23,
+     "lo": 19,
+     "wet": 2
+    },
+    {
+     "hi": 20,
+     "lo": 16,
+     "wet": 4
+    },
+    {
+     "hi": 17,
+     "lo": 13,
+     "wet": 11
+    }
+   ]
+  },
+  {
+   "id": 745044,
+   "name": "Estambul",
+   "country": "Turquía",
+   "cc": "TR",
+   "lat": 41.01384,
+   "lon": 28.94966,
+   "tz": "Europe/Istanbul",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia"
+   ],
+   "blurb": "Dos continentes, bazares y transbordadores.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/1920px-Hagia_Sophia_%28228968325%29.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+    "subject": "Santa Sofía",
+    "author": "Adli Wahid",
+    "license": "CC BY-SA 3.0",
+    "w": 2048,
+    "h": 1238,
+    "article": "Hagia Sophia",
+    "file": "Hagia Sophia (228968325).jpeg"
+   },
+   "climate": [
+    {
+     "hi": 11,
+     "lo": 6,
+     "wet": 10
+    },
+    {
+     "hi": 10,
+     "lo": 4,
+     "wet": 10
+    },
+    {
+     "hi": 14,
+     "lo": 7,
+     "wet": 11
+    },
+    {
+     "hi": 17,
+     "lo": 9,
+     "wet": 9
+    },
+    {
+     "hi": 20,
+     "lo": 13,
+     "wet": 11
+    },
+    {
+     "hi": 28,
+     "lo": 19,
+     "wet": 4
+    },
+    {
+     "hi": 31,
+     "lo": 22,
+     "wet": 3
+    },
+    {
+     "hi": 30,
+     "lo": 22,
+     "wet": 1
+    },
+    {
+     "hi": 26,
+     "lo": 19,
+     "wet": 8
+    },
+    {
+     "hi": 21,
+     "lo": 14,
+     "wet": 8
+    },
+    {
+     "hi": 17,
+     "lo": 11,
+     "wet": 10
+    },
+    {
+     "hi": 12,
+     "lo": 8,
+     "wet": 12
+    }
+   ]
+  },
+  {
+   "id": 3201047,
+   "name": "Dubrovnik",
+   "country": "Croacia",
+   "cc": "HR",
+   "lat": 42.64125,
+   "lon": 18.10909,
+   "tz": "Europe/Zagreb",
+   "tags": [
+    "playa",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Murallas de piedra clara sobre el Adriático.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Dubrovnik_s_24.jpg/1920px-Dubrovnik_s_24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg",
+    "subject": "Murallas",
+    "author": "Miroslav.vajdic",
+    "license": "CC BY-SA 4.0",
+    "w": 5766,
+    "h": 3244,
+    "article": "Walls of Dubrovnik",
+    "file": "Dubrovnik s 24.jpg"
+   },
+   "climate": [
+    {
+     "hi": 13,
+     "lo": 5,
+     "wet": 14
+    },
+    {
+     "hi": 13,
+     "lo": 5,
+     "wet": 8
+    },
+    {
+     "hi": 16,
+     "lo": 7,
+     "wet": 15
+    },
+    {
+     "hi": 18,
+     "lo": 9,
+     "wet": 10
+    },
+    {
+     "hi": 22,
+     "lo": 13,
+     "wet": 15
+    },
+    {
+     "hi": 28,
+     "lo": 18,
+     "wet": 5
+    },
+    {
+     "hi": 31,
+     "lo": 21,
+     "wet": 4
+    },
+    {
+     "hi": 31,
+     "lo": 20,
+     "wet": 6
+    },
+    {
+     "hi": 27,
+     "lo": 17,
+     "wet": 6
+    },
+    {
+     "hi": 22,
+     "lo": 13,
+     "wet": 12
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 15
+    },
+    {
+     "hi": 14,
+     "lo": 5,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 2761369,
+   "name": "Viena",
+   "country": "Austria",
+   "cc": "AT",
+   "lat": 48.20849,
+   "lon": 16.37208,
+   "tz": "Europe/Vienna",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Palacios, música y cafés con periódico.",
+   "days": "2–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wien_-_Schloss_Sch%C3%B6nbrunn.JPG/1920px-Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "subject": "Palacio de Schönbrunn",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "w": 5650,
+    "h": 3860,
+    "article": "Schönbrunn Palace",
+    "file": "Wien - Schloss Schönbrunn.JPG"
+   },
+   "climate": [
+    {
+     "hi": 5,
+     "lo": -1,
+     "wet": 8
+    },
+    {
+     "hi": 8,
+     "lo": 1,
+     "wet": 7
+    },
+    {
+     "hi": 13,
+     "lo": 3,
+     "wet": 8
+    },
+    {
+     "hi": 16,
+     "lo": 7,
+     "wet": 10
+    },
+    {
+     "hi": 20,
+     "lo": 10,
+     "wet": 11
+    },
+    {
+     "hi": 26,
+     "lo": 16,
+     "wet": 10
+    },
+    {
+     "hi": 28,
+     "lo": 18,
+     "wet": 11
+    },
+    {
+     "hi": 28,
+     "lo": 17,
+     "wet": 9
+    },
+    {
+     "hi": 23,
+     "lo": 13,
+     "wet": 10
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 11
+    },
+    {
+     "hi": 9,
+     "lo": 2,
+     "wet": 9
+    },
+    {
+     "hi": 5,
+     "lo": 1,
+     "wet": 9
+    }
+   ]
+  },
+  {
+   "id": 3067696,
+   "name": "Praga",
+   "country": "Chequia",
+   "cc": "CZ",
+   "lat": 50.08804,
+   "lon": 14.42076,
+   "tz": "Europe/Prague",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Torres, puentes y calles empedradas.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/1920px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "subject": "Puente de Carlos",
+    "author": "A.Savin",
+    "license": "FAL",
+    "w": 4555,
+    "h": 3037,
+    "article": "Charles Bridge",
+    "file": "Prague 07-2016 view from Lesser Town Tower of Charles Bridge img3.jpg"
+   },
+   "climate": [
+    {
+     "hi": 5,
+     "lo": 0,
+     "wet": 11
+    },
+    {
+     "hi": 7,
+     "lo": 0,
+     "wet": 8
+    },
+    {
+     "hi": 12,
+     "lo": 2,
+     "wet": 10
+    },
+    {
+     "hi": 16,
+     "lo": 5,
+     "wet": 11
+    },
+    {
+     "hi": 20,
+     "lo": 9,
+     "wet": 10
+    },
+    {
+     "hi": 26,
+     "lo": 14,
+     "wet": 11
+    },
+    {
+     "hi": 27,
+     "lo": 16,
+     "wet": 15
+    },
+    {
+     "hi": 27,
+     "lo": 16,
+     "wet": 11
+    },
+    {
+     "hi": 23,
+     "lo": 12,
+     "wet": 9
+    },
+    {
+     "hi": 16,
+     "lo": 8,
+     "wet": 12
+    },
+    {
+     "hi": 8,
+     "lo": 2,
+     "wet": 11
+    },
+    {
+     "hi": 5,
+     "lo": 0,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 2759794,
+   "name": "Ámsterdam",
+   "country": "Países Bajos",
+   "cc": "NL",
+   "lat": 52.37403,
+   "lon": 4.88969,
+   "tz": "Europe/Amsterdam",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Canales concéntricos, bicicletas y pintura.",
+   "days": "2–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png/1920px-Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+    "subject": "Canales desde el aire",
+    "author": "Andrés Barrios",
+    "license": "CC BY-SA 4.0",
+    "w": 2480,
+    "h": 1654,
+    "article": "Canals of Amsterdam",
+    "file": "Imagen de los canales concéntricos en Ámsterdam.png"
+   },
+   "climate": [
+    {
+     "hi": 7,
+     "lo": 2,
+     "wet": 16
+    },
+    {
+     "hi": 8,
+     "lo": 3,
+     "wet": 13
+    },
+    {
+     "hi": 11,
+     "lo": 4,
+     "wet": 13
+    },
+    {
+     "hi": 14,
+     "lo": 6,
+     "wet": 13
+    },
+    {
+     "hi": 18,
+     "lo": 9,
+     "wet": 12
+    },
+    {
+     "hi": 21,
+     "lo": 13,
+     "wet": 11
+    },
+    {
+     "hi": 21,
+     "lo": 14,
+     "wet": 18
+    },
+    {
+     "hi": 22,
+     "lo": 14,
+     "wet": 12
+    },
+    {
+     "hi": 20,
+     "lo": 12,
+     "wet": 13
+    },
+    {
+     "hi": 15,
+     "lo": 10,
+     "wet": 17
+    },
+    {
+     "hi": 10,
+     "lo": 5,
+     "wet": 16
+    },
+    {
+     "hi": 8,
+     "lo": 4,
+     "wet": 13
+    }
+   ]
+  },
+  {
+   "id": 2618425,
+   "name": "Copenhague",
+   "country": "Dinamarca",
+   "cc": "DK",
+   "lat": 55.67594,
+   "lon": 12.56553,
+   "tz": "Europe/Copenhagen",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "arquitectura"
+   ],
+   "blurb": "Diseño, puerto y ritmo amable.",
+   "days": "2–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Nyhavn_Canal_3.jpg/1920px-The_Nyhavn_Canal_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Nyhavn_Canal_3.jpg",
+    "subject": "Nyhavn",
+    "author": "European Commission",
+    "license": "CC BY 4.0",
+    "w": 5464,
+    "h": 3640,
+    "article": "Nyhavn",
+    "file": "The Nyhavn Canal 3.jpg"
+   },
+   "climate": [
+    {
+     "hi": 4,
+     "lo": 1,
+     "wet": 14
+    },
+    {
+     "hi": 5,
+     "lo": 1,
+     "wet": 9
+    },
+    {
+     "hi": 7,
+     "lo": 2,
+     "wet": 11
+    },
+    {
+     "hi": 11,
+     "lo": 5,
+     "wet": 9
+    },
+    {
+     "hi": 16,
+     "lo": 9,
+     "wet": 8
+    },
+    {
+     "hi": 19,
+     "lo": 12,
+     "wet": 10
+    },
+    {
+     "hi": 20,
+     "lo": 14,
+     "wet": 16
+    },
+    {
+     "hi": 20,
+     "lo": 14,
+     "wet": 11
+    },
+    {
+     "hi": 19,
+     "lo": 14,
+     "wet": 7
+    },
+    {
+     "hi": 13,
+     "lo": 9,
+     "wet": 11
+    },
+    {
+     "hi": 8,
+     "lo": 4,
+     "wet": 12
+    },
+    {
+     "hi": 6,
+     "lo": 3,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 2650225,
+   "name": "Edimburgo",
+   "country": "Reino Unido",
+   "cc": "GB",
+   "lat": 55.95206,
+   "lon": -3.19648,
+   "tz": "Europe/London",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Una ciudad construida sobre un volcán extinto.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg/1920px-Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_-_aerial_-_2025-04-19_01_(cropped).jpg",
+    "subject": "Castillo",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "w": 2627,
+    "h": 1972,
+    "article": "Edinburgh Castle",
+    "file": "Edinburgh Castle - aerial - 2025-04-19 01 (cropped).jpg"
+   },
+   "climate": [
+    {
+     "hi": 6,
+     "lo": 2,
+     "wet": 12
+    },
+    {
+     "hi": 8,
+     "lo": 4,
+     "wet": 12
+    },
+    {
+     "hi": 9,
+     "lo": 3,
+     "wet": 16
+    },
+    {
+     "hi": 12,
+     "lo": 5,
+     "wet": 14
+    },
+    {
+     "hi": 15,
+     "lo": 8,
+     "wet": 11
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 11
+    },
+    {
+     "hi": 18,
+     "lo": 12,
+     "wet": 19
+    },
+    {
+     "hi": 19,
+     "lo": 12,
+     "wet": 15
+    },
+    {
+     "hi": 16,
+     "lo": 10,
+     "wet": 14
+    },
+    {
+     "hi": 13,
+     "lo": 8,
+     "wet": 16
+    },
+    {
+     "hi": 9,
+     "lo": 5,
+     "wet": 13
+    },
+    {
+     "hi": 8,
+     "lo": 4,
+     "wet": 15
+    }
+   ]
+  },
+  {
+   "id": 3413829,
+   "name": "Reikiavik",
+   "country": "Islandia",
+   "cc": "IS",
+   "lat": 64.13548,
+   "lon": -21.89541,
+   "tz": "Atlantic/Reykjavik",
+   "tags": [
+    "naturaleza",
+    "aventura"
+   ],
+   "blurb": "Base para cascadas, glaciares y costa volcánica.",
+   "days": "4–7",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2008-05-24_35_Sk%C3%B3gafoss.jpg/1920px-2008-05-24_35_Sk%C3%B3gafoss.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2008-05-24_35_Sk%C3%B3gafoss.jpg",
+    "subject": "Cascada Skógafoss",
+    "author": "Hansueli Krapf",
+    "license": "CC BY-SA 3.0",
+    "w": 1992,
+    "h": 3517,
+    "article": "Skógafoss",
+    "file": "2008-05-24 35 Skógafoss.jpg"
+   },
+   "climate": [
+    {
+     "hi": 1,
+     "lo": -4,
+     "wet": 18
+    },
+    {
+     "hi": 3,
+     "lo": -1,
+     "wet": 20
+    },
+    {
+     "hi": 3,
+     "lo": -2,
+     "wet": 12
+    },
+    {
+     "hi": 7,
+     "lo": 1,
+     "wet": 15
+    },
+    {
+     "hi": 10,
+     "lo": 5,
+     "wet": 22
+    },
+    {
+     "hi": 11,
+     "lo": 7,
+     "wet": 16
+    },
+    {
+     "hi": 13,
+     "lo": 9,
+     "wet": 14
+    },
+    {
+     "hi": 13,
+     "lo": 9,
+     "wet": 16
+    },
+    {
+     "hi": 11,
+     "lo": 6,
+     "wet": 17
+    },
+    {
+     "hi": 6,
+     "lo": 2,
+     "wet": 19
+    },
+    {
+     "hi": 4,
+     "lo": 0,
+     "wet": 12
+    },
+    {
+     "hi": 2,
+     "lo": -2,
+     "wet": 19
+    }
+   ]
+  },
+  {
+   "id": 3133895,
+   "name": "Tromsø",
+   "country": "Noruega",
+   "cc": "NO",
+   "lat": 69.6489,
+   "lon": 18.95508,
+   "tz": "Europe/Oslo",
+   "tags": [
+    "naturaleza",
+    "aventura",
+    "tranquilo"
+   ],
+   "blurb": "Fiordos y noche polar al norte del círculo ártico.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Troms%C3%B8_sentrum_%285835702754%29.jpg/1920px-Troms%C3%B8_sentrum_%285835702754%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_sentrum_(5835702754).jpg",
+    "subject": "Vista aérea",
+    "author": "The Municipality of Tromsø from Tromsø, Norway",
+    "license": "CC BY 2.0",
+    "w": 2268,
+    "h": 1512,
+    "article": "Tromsø",
+    "file": "Tromsø sentrum (5835702754).jpg"
+   },
+   "climate": [
+    {
+     "hi": -3,
+     "lo": -8,
+     "wet": 17
+    },
+    {
+     "hi": 0,
+     "lo": -5,
+     "wet": 16
+    },
+    {
+     "hi": -1,
+     "lo": -6,
+     "wet": 18
+    },
+    {
+     "hi": 2,
+     "lo": -5,
+     "wet": 19
+    },
+    {
+     "hi": 9,
+     "lo": 2,
+     "wet": 20
+    },
+    {
+     "hi": 15,
+     "lo": 8,
+     "wet": 18
+    },
+    {
+     "hi": 19,
+     "lo": 11,
+     "wet": 12
+    },
+    {
+     "hi": 18,
+     "lo": 11,
+     "wet": 15
+    },
+    {
+     "hi": 13,
+     "lo": 7,
+     "wet": 17
+    },
+    {
+     "hi": 4,
+     "lo": 0,
+     "wet": 20
+    },
+    {
+     "hi": -1,
+     "lo": -5,
+     "wet": 19
+    },
+    {
+     "hi": -3,
+     "lo": -8,
+     "wet": 14
+    }
+   ]
+  },
+  {
+   "id": 2542997,
+   "name": "Marrakech",
+   "country": "Marruecos",
+   "cc": "MA",
+   "lat": 31.63416,
+   "lon": -7.99994,
+   "tz": "Africa/Casablanca",
+   "tags": [
+    "cultura",
+    "gastronomia",
+    "arquitectura"
+   ],
+   "blurb": "Zocos, jardines y patios tras los muros rojos.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Djemaa_el_Fna.jpg/1920px-Djemaa_el_Fna.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg",
+    "subject": "Jemaa el-Fnaa",
+    "author": "Boris Macek",
+    "license": "CC BY-SA 3.0",
+    "w": 5472,
+    "h": 3648,
+    "article": "Jemaa el-Fnaa",
+    "file": "Djemaa el Fna.jpg"
+   },
+   "climate": [
+    {
+     "hi": 21,
+     "lo": 6,
+     "wet": 2
+    },
+    {
+     "hi": 22,
+     "lo": 8,
+     "wet": 4
+    },
+    {
+     "hi": 24,
+     "lo": 10,
+     "wet": 6
+    },
+    {
+     "hi": 29,
+     "lo": 14,
+     "wet": 3
+    },
+    {
+     "hi": 31,
+     "lo": 15,
+     "wet": 4
+    },
+    {
+     "hi": 35,
+     "lo": 19,
+     "wet": 0
+    },
+    {
+     "hi": 39,
+     "lo": 21,
+     "wet": 0
+    },
+    {
+     "hi": 40,
+     "lo": 23,
+     "wet": 0
+    },
+    {
+     "hi": 33,
+     "lo": 19,
+     "wet": 1
+    },
+    {
+     "hi": 30,
+     "lo": 16,
+     "wet": 3
+    },
+    {
+     "hi": 26,
+     "lo": 12,
+     "wet": 2
+    },
+    {
+     "hi": 20,
+     "lo": 8,
+     "wet": 7
+    }
+   ]
+  },
+  {
+   "id": 3369157,
+   "name": "Ciudad del Cabo",
+   "country": "Sudáfrica",
+   "cc": "ZA",
+   "lat": -33.92584,
+   "lon": 18.42322,
+   "tz": "Africa/Johannesburg",
+   "tags": [
+    "naturaleza",
+    "playa",
+    "ciudad",
+    "aventura"
+   ],
+   "blurb": "Una montaña plana, dos océanos cerca y viñedos.",
+   "days": "4–6",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/1920px-Table_Mountain_DanieVDM.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+    "subject": "Table Mountain desde la playa",
+    "author": "Danie van der Merwe from Cape Town, South Africa",
+    "license": "CC BY 2.0",
+    "w": 2048,
+    "h": 1340,
+    "article": "Table Mountain",
+    "file": "Table Mountain DanieVDM.jpg"
+   },
+   "climate": [
+    {
+     "hi": 26,
+     "lo": 17,
+     "wet": 3
+    },
+    {
+     "hi": 26,
+     "lo": 17,
+     "wet": 2
+    },
+    {
+     "hi": 24,
+     "lo": 16,
+     "wet": 6
+    },
+    {
+     "hi": 22,
+     "lo": 14,
+     "wet": 5
+    },
+    {
+     "hi": 19,
+     "lo": 12,
+     "wet": 8
+    },
+    {
+     "hi": 17,
+     "lo": 11,
+     "wet": 14
+    },
+    {
+     "hi": 16,
+     "lo": 9,
+     "wet": 14
+    },
+    {
+     "hi": 17,
+     "lo": 9,
+     "wet": 12
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 7
+    },
+    {
+     "hi": 23,
+     "lo": 13,
+     "wet": 5
+    },
+    {
+     "hi": 24,
+     "lo": 15,
+     "wet": 4
+    },
+    {
+     "hi": 25,
+     "lo": 16,
+     "wet": 4
+    }
+   ]
+  },
+  {
+   "id": 148730,
+   "name": "Zanzíbar",
+   "country": "Tanzania",
+   "cc": "TZ",
+   "lat": -6.16394,
+   "lon": 39.19793,
+   "tz": "Africa/Dar_es_Salaam",
+   "tags": [
+    "playa",
+    "cultura"
+   ],
+   "blurb": "Arena blanca y la ciudad de piedra suajili.",
+   "days": "4–7",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Original_4b713299-08fb-4d32-9299-6844e8a97a78_IMG_20211201_154556.jpg/1920px-Original_4b713299-08fb-4d32-9299-6844e8a97a78_IMG_20211201_154556.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Original_4b713299-08fb-4d32-9299-6844e8a97a78_IMG_20211201_154556.jpg",
+    "subject": "Playa de Nungwi",
+    "author": "Sansibar-freundeskreis.de",
+    "license": "CC BY-SA 4.0",
+    "w": 3632,
+    "h": 1846,
+    "article": "Nungwi",
+    "file": "Original 4b713299-08fb-4d32-9299-6844e8a97a78 IMG 20211201 154556.jpg"
+   },
+   "climate": [
+    {
+     "hi": 32,
+     "lo": 25,
+     "wet": 14
+    },
+    {
+     "hi": 33,
+     "lo": 26,
+     "wet": 12
+    },
+    {
+     "hi": 32,
+     "lo": 25,
+     "wet": 20
+    },
+    {
+     "hi": 28,
+     "lo": 24,
+     "wet": 27
+    },
+    {
+     "hi": 28,
+     "lo": 24,
+     "wet": 21
+    },
+    {
+     "hi": 28,
+     "lo": 23,
+     "wet": 19
+    },
+    {
+     "hi": 28,
+     "lo": 22,
+     "wet": 14
+    },
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 18
+    },
+    {
+     "hi": 30,
+     "lo": 22,
+     "wet": 16
+    },
+    {
+     "hi": 31,
+     "lo": 23,
+     "wet": 23
+    },
+    {
+     "hi": 30,
+     "lo": 24,
+     "wet": 24
+    },
+    {
+     "hi": 31,
+     "lo": 25,
+     "wet": 23
+    }
+   ]
+  },
+  {
+   "id": 1850147,
+   "name": "Tokio",
+   "country": "Japón",
+   "cc": "JP",
+   "lat": 35.6895,
+   "lon": 139.69171,
+   "tz": "Asia/Tokyo",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Cientos de barrios dentro de una misma ciudad.",
+   "days": "4–7",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/1920px-Shibuya_Crossing%2C_Aerial.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg",
+    "subject": "Cruce de Shibuya",
+    "author": "David Kernan",
+    "license": "CC BY 4.0",
+    "w": 3840,
+    "h": 2160,
+    "article": "Shibuya Crossing",
+    "file": "Shibuya Crossing, Aerial.jpg"
+   },
+   "climate": [
+    {
+     "hi": 10,
+     "lo": 0,
+     "wet": 4
+    },
+    {
+     "hi": 11,
+     "lo": 2,
+     "wet": 7
+    },
+    {
+     "hi": 15,
+     "lo": 5,
+     "wet": 13
+    },
+    {
+     "hi": 20,
+     "lo": 11,
+     "wet": 13
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 15
+    },
+    {
+     "hi": 27,
+     "lo": 20,
+     "wet": 15
+    },
+    {
+     "hi": 33,
+     "lo": 24,
+     "wet": 12
+    },
+    {
+     "hi": 34,
+     "lo": 26,
+     "wet": 15
+    },
+    {
+     "hi": 30,
+     "lo": 23,
+     "wet": 13
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 12
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 7
+    },
+    {
+     "hi": 12,
+     "lo": 3,
+     "wet": 5
+    }
+   ]
+  },
+  {
+   "id": 1857910,
+   "name": "Kioto",
+   "country": "Japón",
+   "cc": "JP",
+   "lat": 35.02107,
+   "lon": 135.75385,
+   "tz": "Asia/Tokyo",
+   "tags": [
+    "cultura",
+    "arquitectura",
+    "tranquilo",
+    "gastronomia"
+   ],
+   "blurb": "Templos, jardines y casas de madera.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Kiyomizu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
+    "subject": "Templo Kiyomizu-dera",
+    "author": "Jordy Meow",
+    "license": "CC BY-SA 3.0",
+    "w": 1452,
+    "h": 969,
+    "article": "Kiyomizu-dera",
+    "file": "Kiyomizu.jpg"
+   },
+   "climate": [
+    {
+     "hi": 9,
+     "lo": 0,
+     "wet": 9
+    },
+    {
+     "hi": 9,
+     "lo": 1,
+     "wet": 10
+    },
+    {
+     "hi": 14,
+     "lo": 4,
+     "wet": 12
+    },
+    {
+     "hi": 20,
+     "lo": 10,
+     "wet": 11
+    },
+    {
+     "hi": 23,
+     "lo": 14,
+     "wet": 11
+    },
+    {
+     "hi": 27,
+     "lo": 19,
+     "wet": 15
+    },
+    {
+     "hi": 33,
+     "lo": 24,
+     "wet": 14
+    },
+    {
+     "hi": 34,
+     "lo": 25,
+     "wet": 15
+    },
+    {
+     "hi": 31,
+     "lo": 22,
+     "wet": 14
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 11
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 7
+    },
+    {
+     "hi": 11,
+     "lo": 2,
+     "wet": 5
+    }
+   ]
+  },
+  {
+   "id": 1609350,
+   "name": "Bangkok",
+   "country": "Tailandia",
+   "cc": "TH",
+   "lat": 13.75398,
+   "lon": 100.50144,
+   "tz": "Asia/Bangkok",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "cultura"
+   ],
+   "blurb": "Templos junto al río y cocina a cualquier hora.",
+   "days": "3–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/1920px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+    "subject": "Templo Wat Arun",
+    "author": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "w": 8192,
+    "h": 5464,
+    "article": "Wat Arun",
+    "file": "เจดีย์ประธานทรงปรางค์วัดอรุณ2.jpg"
+   },
+   "climate": [
+    {
+     "hi": 32,
+     "lo": 22,
+     "wet": 2
+    },
+    {
+     "hi": 33,
+     "lo": 24,
+     "wet": 7
+    },
+    {
+     "hi": 34,
+     "lo": 26,
+     "wet": 8
+    },
+    {
+     "hi": 35,
+     "lo": 28,
+     "wet": 10
+    },
+    {
+     "hi": 34,
+     "lo": 27,
+     "wet": 21
+    },
+    {
+     "hi": 32,
+     "lo": 26,
+     "wet": 25
+    },
+    {
+     "hi": 31,
+     "lo": 26,
+     "wet": 28
+    },
+    {
+     "hi": 32,
+     "lo": 25,
+     "wet": 26
+    },
+    {
+     "hi": 31,
+     "lo": 25,
+     "wet": 29
+    },
+    {
+     "hi": 32,
+     "lo": 25,
+     "wet": 22
+    },
+    {
+     "hi": 31,
+     "lo": 23,
+     "wet": 11
+    },
+    {
+     "hi": 32,
+     "lo": 23,
+     "wet": 3
+    }
+   ]
+  },
+  {
+   "id": 1622846,
+   "name": "Ubud",
+   "country": "Indonesia",
+   "cc": "ID",
+   "lat": -8.5098,
+   "lon": 115.2654,
+   "tz": "Asia/Makassar",
+   "tags": [
+    "naturaleza",
+    "tranquilo",
+    "cultura"
+   ],
+   "blurb": "Arrozales en terraza y templos en el interior de Bali.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tegallalang_Rice_Terraces_Bali_1.jpg/1920px-Tegallalang_Rice_Terraces_Bali_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tegallalang_Rice_Terraces_Bali_1.jpg",
+    "subject": "Arrozales de Tegallalang",
+    "article": "Tegallalang",
+    "file": "Tegallalang Rice Terraces Bali 1.jpg",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0",
+    "w": 6016,
+    "h": 4000
+   },
+   "climate": [
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 27
+    },
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 27
+    },
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 25
+    },
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 24
+    },
+    {
+     "hi": 28,
+     "lo": 22,
+     "wet": 22
+    },
+    {
+     "hi": 28,
+     "lo": 21,
+     "wet": 20
+    },
+    {
+     "hi": 27,
+     "lo": 21,
+     "wet": 25
+    },
+    {
+     "hi": 27,
+     "lo": 20,
+     "wet": 18
+    },
+    {
+     "hi": 28,
+     "lo": 21,
+     "wet": 19
+    },
+    {
+     "hi": 30,
+     "lo": 21,
+     "wet": 20
+    },
+    {
+     "hi": 30,
+     "lo": 22,
+     "wet": 24
+    },
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 27
+    }
+   ]
+  },
+  {
+   "id": 1581130,
+   "name": "Hanói",
+   "country": "Vietnam",
+   "cc": "VN",
+   "lat": 21.0245,
+   "lon": 105.84117,
+   "tz": "Asia/Bangkok",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "cultura"
+   ],
+   "blurb": "Lagos, casco antiguo y desayunos de caldo.",
+   "days": "2–4",
+   "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Thap_Rua.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thap_Rua.jpg",
+    "subject": "Lago Hoàn Kiếm",
+    "author": "Cyril Doussin from London, United Kingdom",
+    "license": "CC BY-SA 2.0",
+    "w": 1536,
+    "h": 1320,
+    "article": "Hoàn Kiếm Lake",
+    "file": "Thap Rua.jpg"
+   },
+   "climate": [
+    {
+     "hi": 22,
+     "lo": 13,
+     "wet": 7
+    },
+    {
+     "hi": 23,
+     "lo": 16,
+     "wet": 12
+    },
+    {
+     "hi": 26,
+     "lo": 18,
+     "wet": 8
+    },
+    {
+     "hi": 31,
+     "lo": 23,
+     "wet": 11
+    },
+    {
+     "hi": 31,
+     "lo": 25,
+     "wet": 19
+    },
+    {
+     "hi": 33,
+     "lo": 26,
+     "wet": 23
+    },
+    {
+     "hi": 33,
+     "lo": 26,
+     "wet": 22
+    },
+    {
+     "hi": 32,
+     "lo": 26,
+     "wet": 26
+    },
+    {
+     "hi": 31,
+     "lo": 25,
+     "wet": 22
+    },
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 11
+    },
+    {
+     "hi": 26,
+     "lo": 18,
+     "wet": 6
+    },
+    {
+     "hi": 23,
+     "lo": 15,
+     "wet": 6
+    }
+   ]
+  },
+  {
+   "id": 1269515,
+   "name": "Jaipur",
+   "country": "India",
+   "cc": "IN",
+   "lat": 26.91962,
+   "lon": 75.78781,
+   "tz": "Asia/Kolkata",
+   "tags": [
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Fachadas rosadas, fuertes y observatorios.",
+   "days": "2–3",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1920px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+    "subject": "Palacio Hawa Mahal",
+    "author": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "w": 3345,
+    "h": 2509,
+    "article": "Hawa Mahal",
+    "file": "East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg"
+   },
+   "climate": [
+    {
+     "hi": 21,
+     "lo": 8,
+     "wet": 2
+    },
+    {
+     "hi": 26,
+     "lo": 13,
+     "wet": 2
+    },
+    {
+     "hi": 31,
+     "lo": 17,
+     "wet": 3
+    },
+    {
+     "hi": 36,
+     "lo": 23,
+     "wet": 1
+    },
+    {
+     "hi": 39,
+     "lo": 26,
+     "wet": 3
+    },
+    {
+     "hi": 37,
+     "lo": 27,
+     "wet": 11
+    },
+    {
+     "hi": 33,
+     "lo": 25,
+     "wet": 24
+    },
+    {
+     "hi": 31,
+     "lo": 24,
+     "wet": 17
+    },
+    {
+     "hi": 32,
+     "lo": 24,
+     "wet": 12
+    },
+    {
+     "hi": 31,
+     "lo": 20,
+     "wet": 2
+    },
+    {
+     "hi": 27,
+     "lo": 15,
+     "wet": 1
+    },
+    {
+     "hi": 23,
+     "lo": 11,
+     "wet": 1
+    }
+   ]
+  },
+  {
+   "id": 1880252,
+   "name": "Singapur",
+   "country": "Singapur",
+   "cc": "SG",
+   "lat": 1.28967,
+   "lon": 103.85007,
+   "tz": "Asia/Singapore",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "arquitectura"
+   ],
+   "blurb": "Jardines verticales y mercados de comida.",
+   "days": "2–4",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/1920px-Marina_Bay_Sands_%28I%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_(I).jpg",
+    "subject": "Marina Bay Sands",
+    "author": "Supanut Arunoprayote",
+    "license": "CC BY 4.0",
+    "w": 6366,
+    "h": 4244,
+    "article": "Marina Bay Sands",
+    "file": "Marina Bay Sands (I).jpg"
+   },
+   "climate": [
+    {
+     "hi": 29,
+     "lo": 24,
+     "wet": 27
+    },
+    {
+     "hi": 30,
+     "lo": 24,
+     "wet": 20
+    },
+    {
+     "hi": 30,
+     "lo": 25,
+     "wet": 24
+    },
+    {
+     "hi": 30,
+     "lo": 25,
+     "wet": 26
+    },
+    {
+     "hi": 31,
+     "lo": 26,
+     "wet": 23
+    },
+    {
+     "hi": 30,
+     "lo": 26,
+     "wet": 20
+    },
+    {
+     "hi": 31,
+     "lo": 26,
+     "wet": 21
+    },
+    {
+     "hi": 30,
+     "lo": 25,
+     "wet": 24
+    },
+    {
+     "hi": 30,
+     "lo": 25,
+     "wet": 22
+    },
+    {
+     "hi": 31,
+     "lo": 25,
+     "wet": 20
+    },
+    {
+     "hi": 30,
+     "lo": 24,
+     "wet": 27
+    },
+    {
+     "hi": 30,
+     "lo": 24,
+     "wet": 27
+    }
+   ]
+  },
+  {
+   "id": 5128581,
+   "name": "Nueva York",
+   "country": "Estados Unidos",
+   "cc": "US",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "tz": "America/New_York",
+   "tags": [
+    "ciudad",
+    "cultura",
+    "arquitectura",
+    "gastronomia"
+   ],
+   "blurb": "Barrios, museos y un horizonte inconfundible.",
+   "days": "4–7",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/1920px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
+    "subject": "Puente de Brooklyn",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "w": 26508,
+    "h": 8836,
+    "article": "Brooklyn Bridge",
+    "file": "Brooklyn Bridge and the Lower Manhattan skyline from Pebble Beach, New York.jpg"
+   },
+   "climate": [
+    {
+     "hi": 5,
+     "lo": -2,
+     "wet": 12
+    },
+    {
+     "hi": 7,
+     "lo": -2,
+     "wet": 8
+    },
+    {
+     "hi": 11,
+     "lo": 2,
+     "wet": 10
+    },
+    {
+     "hi": 17,
+     "lo": 7,
+     "wet": 11
+    },
+    {
+     "hi": 22,
+     "lo": 12,
+     "wet": 11
+    },
+    {
+     "hi": 28,
+     "lo": 17,
+     "wet": 11
+    },
+    {
+     "hi": 31,
+     "lo": 21,
+     "wet": 16
+    },
+    {
+     "hi": 28,
+     "lo": 18,
+     "wet": 11
+    },
+    {
+     "hi": 25,
+     "lo": 16,
+     "wet": 9
+    },
+    {
+     "hi": 20,
+     "lo": 10,
+     "wet": 6
+    },
+    {
+     "hi": 12,
+     "lo": 4,
+     "wet": 8
+    },
+    {
+     "hi": 6,
+     "lo": -2,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 3530597,
+   "name": "Ciudad de México",
+   "country": "México",
+   "cc": "MX",
+   "lat": 19.42847,
+   "lon": -99.12766,
+   "tz": "America/Mexico_City",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "cultura",
+    "arquitectura"
+   ],
+   "blurb": "Capas prehispánicas, coloniales y modernas.",
+   "days": "4–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bellas_Artes_01.jpg/1920px-Bellas_Artes_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellas_Artes_01.jpg",
+    "subject": "Palacio de Bellas Artes",
+    "author": "Xavier Quetzalcoatl Contreras Castillo",
+    "license": "CC BY-SA 3.0",
+    "w": 4140,
+    "h": 2760,
+    "article": "Palacio de Bellas Artes",
+    "file": "Bellas Artes 01.jpg"
+   },
+   "climate": [
+    {
+     "hi": 23,
+     "lo": 8,
+     "wet": 1
+    },
+    {
+     "hi": 25,
+     "lo": 9,
+     "wet": 2
+    },
+    {
+     "hi": 28,
+     "lo": 11,
+     "wet": 3
+    },
+    {
+     "hi": 28,
+     "lo": 12,
+     "wet": 3
+    },
+    {
+     "hi": 29,
+     "lo": 14,
+     "wet": 13
+    },
+    {
+     "hi": 27,
+     "lo": 14,
+     "wet": 15
+    },
+    {
+     "hi": 23,
+     "lo": 13,
+     "wet": 27
+    },
+    {
+     "hi": 23,
+     "lo": 13,
+     "wet": 28
+    },
+    {
+     "hi": 24,
+     "lo": 13,
+     "wet": 24
+    },
+    {
+     "hi": 23,
+     "lo": 11,
+     "wet": 12
+    },
+    {
+     "hi": 24,
+     "lo": 10,
+     "wet": 3
+    },
+    {
+     "hi": 21,
+     "lo": 8,
+     "wet": 4
+    }
+   ]
+  },
+  {
+   "id": 3941584,
+   "name": "Cuzco",
+   "country": "Perú",
+   "cc": "PE",
+   "lat": -13.53188,
+   "lon": -71.96701,
+   "tz": "America/Lima",
+   "tags": [
+    "cultura",
+    "aventura",
+    "naturaleza"
+   ],
+   "blurb": "Puerta del Valle Sagrado, a 3.400 metros.",
+   "days": "4–6",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1920px-Machu_Picchu%2C_2023_%28012%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+    "subject": "Machu Picchu",
+    "author": "Draceane",
+    "license": "CC BY-SA 4.0",
+    "w": 6960,
+    "h": 4640,
+    "article": "Machu Picchu",
+    "file": "Machu Picchu, 2023 (012).jpg"
+   },
+   "climate": [
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 27
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 28
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 26
+    },
+    {
+     "hi": 17,
+     "lo": 7,
+     "wet": 19
+    },
+    {
+     "hi": 18,
+     "lo": 7,
+     "wet": 9
+    },
+    {
+     "hi": 18,
+     "lo": 5,
+     "wet": 2
+    },
+    {
+     "hi": 19,
+     "lo": 4,
+     "wet": 1
+    },
+    {
+     "hi": 19,
+     "lo": 5,
+     "wet": 7
+    },
+    {
+     "hi": 20,
+     "lo": 6,
+     "wet": 14
+    },
+    {
+     "hi": 19,
+     "lo": 7,
+     "wet": 22
+    },
+    {
+     "hi": 19,
+     "lo": 8,
+     "wet": 25
+    },
+    {
+     "hi": 18,
+     "lo": 8,
+     "wet": 26
+    }
+   ]
+  },
+  {
+   "id": 3451190,
+   "name": "Río de Janeiro",
+   "country": "Brasil",
+   "cc": "BR",
+   "lat": -22.90642,
+   "lon": -43.18223,
+   "tz": "America/Sao_Paulo",
+   "tags": [
+    "playa",
+    "naturaleza",
+    "ciudad"
+   ],
+   "blurb": "Morros de granito entre playas urbanas.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg/1920px-P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+    "subject": "Pan de Azúcar",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "w": 5690,
+    "h": 3201,
+    "article": "Sugarloaf Mountain",
+    "file": "Pão de Açucar - Sugarloaf Mountain - Zuckerhut - 2022.jpg"
+   },
+   "climate": [
+    {
+     "hi": 30,
+     "lo": 24,
+     "wet": 17
+    },
+    {
+     "hi": 31,
+     "lo": 24,
+     "wet": 10
+    },
+    {
+     "hi": 29,
+     "lo": 24,
+     "wet": 11
+    },
+    {
+     "hi": 27,
+     "lo": 22,
+     "wet": 12
+    },
+    {
+     "hi": 27,
+     "lo": 20,
+     "wet": 5
+    },
+    {
+     "hi": 26,
+     "lo": 19,
+     "wet": 7
+    },
+    {
+     "hi": 24,
+     "lo": 18,
+     "wet": 7
+    },
+    {
+     "hi": 25,
+     "lo": 18,
+     "wet": 7
+    },
+    {
+     "hi": 28,
+     "lo": 20,
+     "wet": 7
+    },
+    {
+     "hi": 27,
+     "lo": 21,
+     "wet": 14
+    },
+    {
+     "hi": 28,
+     "lo": 21,
+     "wet": 13
+    },
+    {
+     "hi": 30,
+     "lo": 23,
+     "wet": 14
+    }
+   ]
+  },
+  {
+   "id": 3435910,
+   "name": "Buenos Aires",
+   "country": "Argentina",
+   "cc": "AR",
+   "lat": -34.61315,
+   "lon": -58.37723,
+   "tz": "America/Argentina/Buenos_Aires",
+   "tags": [
+    "ciudad",
+    "gastronomia",
+    "cultura"
+   ],
+   "blurb": "Librerías, parrillas y barrios con carácter.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg/1920px-Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires,_Argentina.jpg",
+    "subject": "Teatro Colón",
+    "author": "EEJCC",
+    "license": "CC0",
+    "w": 3847,
+    "h": 2748,
+    "article": "Teatro Colón",
+    "file": "Fachada del Teatro Colón en Buenos Aires, Argentina.jpg"
+   },
+   "climate": [
+    {
+     "hi": 29,
+     "lo": 22,
+     "wet": 7
+    },
+    {
+     "hi": 29,
+     "lo": 21,
+     "wet": 7
+    },
+    {
+     "hi": 27,
+     "lo": 20,
+     "wet": 10
+    },
+    {
+     "hi": 21,
+     "lo": 14,
+     "wet": 9
+    },
+    {
+     "hi": 18,
+     "lo": 11,
+     "wet": 7
+    },
+    {
+     "hi": 15,
+     "lo": 9,
+     "wet": 7
+    },
+    {
+     "hi": 14,
+     "lo": 7,
+     "wet": 5
+    },
+    {
+     "hi": 16,
+     "lo": 9,
+     "wet": 6
+    },
+    {
+     "hi": 19,
+     "lo": 11,
+     "wet": 5
+    },
+    {
+     "hi": 23,
+     "lo": 14,
+     "wet": 9
+    },
+    {
+     "hi": 25,
+     "lo": 17,
+     "wet": 10
+    },
+    {
+     "hi": 28,
+     "lo": 19,
+     "wet": 9
+    }
+   ]
+  },
+  {
+   "id": 7647007,
+   "name": "Bariloche",
+   "country": "Argentina",
+   "cc": "AR",
+   "lat": -41.14557,
+   "lon": -71.30822,
+   "tz": "America/Argentina/Salta",
+   "tags": [
+    "naturaleza",
+    "aventura",
+    "tranquilo"
+   ],
+   "blurb": "Lagos andinos y senderos en la Patagonia.",
+   "days": "4–6",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/View_from_the_Golf_course_at_Llao_Llao.jpg/1920px-View_from_the_Golf_course_at_Llao_Llao.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_the_Golf_course_at_Llao_Llao.jpg",
+    "subject": "Lago Nahuel Huapi",
+    "author": "David",
+    "license": "CC BY 2.0",
+    "w": 3135,
+    "h": 2192,
+    "article": "Nahuel Huapi Lake",
+    "file": "View from the Golf course at Llao Llao.jpg"
+   },
+   "climate": [
+    {
+     "hi": 24,
+     "lo": 11,
+     "wet": 1
+    },
+    {
+     "hi": 23,
+     "lo": 11,
+     "wet": 4
+    },
+    {
+     "hi": 18,
+     "lo": 9,
+     "wet": 9
+    },
+    {
+     "hi": 13,
+     "lo": 6,
+     "wet": 11
+    },
+    {
+     "hi": 8,
+     "lo": 3,
+     "wet": 13
+    },
+    {
+     "hi": 6,
+     "lo": 2,
+     "wet": 18
+    },
+    {
+     "hi": 6,
+     "lo": 0,
+     "wet": 13
+    },
+    {
+     "hi": 7,
+     "lo": 1,
+     "wet": 14
+    },
+    {
+     "hi": 8,
+     "lo": 2,
+     "wet": 14
+    },
+    {
+     "hi": 14,
+     "lo": 4,
+     "wet": 6
+    },
+    {
+     "hi": 16,
+     "lo": 6,
+     "wet": 10
+    },
+    {
+     "hi": 20,
+     "lo": 9,
+     "wet": 5
+    }
+   ]
+  },
+  {
+   "id": 2147714,
+   "name": "Sídney",
+   "country": "Australia",
+   "cc": "AU",
+   "lat": -33.86785,
+   "lon": 151.20732,
+   "tz": "Australia/Sydney",
+   "tags": [
+    "ciudad",
+    "playa",
+    "arquitectura"
+   ],
+   "blurb": "Una bahía, una ópera y playas de surf.",
+   "days": "4–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/1920px-Sydney_opera_house_side_view.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+    "subject": "Ópera",
+    "author": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+    "license": "CC BY-SA 3.0",
+    "w": 3072,
+    "h": 2048,
+    "article": "Sydney Opera House",
+    "file": "Sydney opera house side view.jpg"
+   },
+   "climate": [
+    {
+     "hi": 26,
+     "lo": 19,
+     "wet": 16
+    },
+    {
+     "hi": 27,
+     "lo": 19,
+     "wet": 13
+    },
+    {
+     "hi": 26,
+     "lo": 18,
+     "wet": 15
+    },
+    {
+     "hi": 22,
+     "lo": 14,
+     "wet": 12
+    },
+    {
+     "hi": 19,
+     "lo": 11,
+     "wet": 14
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 7
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "wet": 8
+    },
+    {
+     "hi": 18,
+     "lo": 9,
+     "wet": 10
+    },
+    {
+     "hi": 22,
+     "lo": 11,
+     "wet": 6
+    },
+    {
+     "hi": 25,
+     "lo": 14,
+     "wet": 10
+    },
+    {
+     "hi": 25,
+     "lo": 16,
+     "wet": 14
+    },
+    {
+     "hi": 27,
+     "lo": 18,
+     "wet": 10
+    }
+   ]
+  },
+  {
+   "id": 6204696,
+   "name": "Queenstown",
+   "country": "Nueva Zelanda",
+   "cc": "NZ",
+   "lat": -45.03023,
+   "lon": 168.6627,
+   "tz": "Pacific/Auckland",
+   "tags": [
+    "naturaleza",
+    "aventura"
+   ],
+   "blurb": "Montañas y lago para pasar el día fuera.",
+   "days": "3–5",
+   "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/LakeWakatipuNov172024_02.jpg/1920px-LakeWakatipuNov172024_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LakeWakatipuNov172024_02.jpg",
+    "subject": "Lago Wakatipu",
+    "author": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+    "license": "CC BY-SA 4.0",
+    "w": 7874,
+    "h": 5241,
+    "article": "Lake Wakatipu",
+    "file": "LakeWakatipuNov172024 02.jpg"
+   },
+   "climate": [
+    {
+     "hi": 23,
+     "lo": 13,
+     "wet": 10
+    },
+    {
+     "hi": 21,
+     "lo": 12,
+     "wet": 12
+    },
+    {
+     "hi": 18,
+     "lo": 10,
+     "wet": 13
+    },
+    {
+     "hi": 16,
+     "lo": 8,
+     "wet": 10
+    },
+    {
+     "hi": 12,
+     "lo": 6,
+     "wet": 15
+    },
+    {
+     "hi": 8,
+     "lo": 3,
+     "wet": 10
+    },
+    {
+     "hi": 8,
+     "lo": 2,
+     "wet": 9
+    },
+    {
+     "hi": 9,
+     "lo": 2,
+     "wet": 12
+    },
+    {
+     "hi": 10,
+     "lo": 3,
+     "wet": 20
+    },
+    {
+     "hi": 13,
+     "lo": 5,
+     "wet": 17
+    },
+    {
+     "hi": 18,
+     "lo": 8,
+     "wet": 12
+    },
+    {
+     "hi": 20,
+     "lo": 11,
+     "wet": 15
+    }
+   ]
+  }
+ ]
+}
