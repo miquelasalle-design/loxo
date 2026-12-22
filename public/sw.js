@@ -1,5 +1,5 @@
 // Sin conexión: páginas y datos ya visitados. Los viajes viven en IndexedDB.
-const V = "loxo-v3", MAX = 800;
+const V = "loxo-v4", MAX = 800;
 const CORE = ["/", "/viajes", "/guardados", "/mapa", "/explorar", "/nuevo", "/perfil", "/compartido"];
 
 /* Guarda cada pantalla principal junto con los scripts y estilos que enlaza. Un fallo suelto no impide instalar. */
@@ -11,6 +11,15 @@ const precache = async () => {
     for (const m of (await res.clone().text()).matchAll(/\/_next\/static\/[\w./~-]+\.(?:js|css|woff2)/g)) assets.add(m[0]);
     await c.put(p, res);
   }));
+  // Las piezas que se cargan bajo demanda (el mapa, el globo) solo aparecen citadas dentro de los scripts.
+  const seen = new Set();
+  for (let todo = [...assets]; todo.length;) {
+    todo.forEach((a) => seen.add(a));
+    await Promise.allSettled(todo.filter((a) => a.endsWith(".js")).map(async (a) => {
+      for (const m of (await (await fetch(a)).text()).matchAll(/static\/chunks\/[\w.~-]+\.(?:js|css)/g)) assets.add("/_next/" + m[0]);
+    }));
+    todo = [...assets].filter((a) => !seen.has(a));
+  }
   await Promise.allSettled([...assets, "/maplibre-gl-worker.mjs", "/icon.svg"].map((a) => c.add(a)));
 };
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(precache()); });
